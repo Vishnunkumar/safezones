@@ -1,0 +1,414 @@
+.safe-zones {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f9f9f9;
+  min-height: 100vh;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  color: #222;
+}
+
+.header p {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+/* Ad Banners */
+.ad-banner {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.ad-banner small {
+  display: block;
+  font-size: 11px;
+  color: #999;
+  margin-bottom: 8px;
+}
+
+.ad-placeholder {
+  font-size: 13px;
+  color: #bbb;
+  background: #f5f5f5;
+  padding: 16px;
+  border-radius: 4px;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-ad {
+  margin-top: 32px;
+  margin-bottom: 0;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 24px;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  overflow: hidden;
+}
+
+.tab {
+  flex: 1;
+  padding: 12px 16px;
+  border: none;
+  background: white;
+  border-right: 1px solid #e0e0e0;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: #666;
+  transition: all 0.2s;
+}
+
+.tab:last-child {
+  border-right: none;
+}
+
+.tab.active {
+  background: #222;
+  color: white;
+}
+
+.tab:hover:not(.active) {
+  background: #f5f5f5;
+}
+
+/* Tab Content */
+.tab-content {
+  min-height: 400px;
+}
+
+.tab-pane {
+  animation: fadeIn 0.2s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Streak Section */
+.streak-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  padding: 40px 20px;
+  text-align: center;
+  margin-bottom: 24px;
+  color: white;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.streak-number {
+  font-size: 64px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.streak-label {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* Location Input */
+.location-input {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.location-input input {
+  flex: 1;
+  padding: 12px 14px;
+  font-size: 14px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+.location-input input:focus {
+  outline: none;
+  border-color: #222;
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.05);
+}
+
+.location-input button {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: #222;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.location-input button:hover:not(:disabled) {
+  background: #000;
+}
+
+.location-input button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* Main Buttons */
+.log-button {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  background: #22c55e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 24px;
+  transition: background 0.2s;
+}
+
+.log-button:hover {
+  background: #16a34a;
+}
+
+.log-button:active {
+  transform: scale(0.98);
+}
+
+.share-button {
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 16px;
+}
+
+.share-button:hover {
+  background: #2563eb;
+}
+
+/* My Drives */
+.my-drives {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.my-drives h3 {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  color: #222;
+}
+
+.drive-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 13px;
+}
+
+.drive-item:last-child {
+  border-bottom: none;
+}
+
+.drive-location {
+  font-weight: 600;
+  color: #222;
+}
+
+.drive-date {
+  color: #999;
+}
+
+/* Violation Buttons */
+.violation-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.violation-btn {
+  padding: 14px 12px;
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s;
+}
+
+.violation-btn:hover {
+  border-color: #222;
+  background: #f9f9f9;
+}
+
+.violation-btn:active {
+  transform: scale(0.98);
+}
+
+/* Recent Violations */
+.recent-violations {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.recent-violations h3 {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  color: #222;
+}
+
+.violation-item {
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 13px;
+}
+
+.violation-item:last-child {
+  border-bottom: none;
+}
+
+.violation-type {
+  font-weight: 600;
+  color: #d32f2f;
+  margin-bottom: 2px;
+}
+
+.violation-location {
+  color: #999;
+  font-size: 12px;
+}
+
+/* Leaderboard */
+.leaderboard-section {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.leaderboard-section h2 {
+  font-size: 16px;
+  margin: 0 0 14px 0;
+  color: #222;
+}
+
+.leaderboard-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.leaderboard-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #f9f9f9;
+  border-radius: 6px;
+  border-left: 4px solid #22c55e;
+}
+
+.leaderboard-item.worst {
+  border-left-color: #ef4444;
+}
+
+.rank {
+  font-size: 16px;
+  font-weight: 700;
+  color: #666;
+  min-width: 40px;
+}
+
+.road-info {
+  flex: 1;
+}
+
+.road-name {
+  font-weight: 600;
+  color: #222;
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+
+.road-count {
+  font-size: 12px;
+  color: #999;
+}
+
+/* Empty State */
+.empty {
+  text-align: center;
+  padding: 32px 16px;
+  color: #999;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .safe-zones {
+    padding: 12px;
+  }
+
+  .header h1 {
+    font-size: 24px;
+  }
+
+  .violation-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .tabs {
+    margin-bottom: 16px;
+  }
+
+  .tab {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+}
